@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Ingredient Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <div class="container left">
+      <h1>Recipe Ingredient Calculator</h1>
+
+      <label for="recipe">Choose a recipe:</label>
+      <select id="recipe">
+      </select>
+
+      <label for="count">How many?</label>
+      <input type="number" id="count" min="1" value="1">
+
+      <button id="calculate">Calculate</button>
+
+      <div id="results"></div>
+    </div>
+
+    <aside class="shopping right">
+      <h2>Shopping List</h2>
+      <ul id="shopping-list"></ul>
+      <button id="clear-shopping">Clear Shopping List</button>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

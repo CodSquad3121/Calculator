@@ -1,0 +1,90 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fff8e1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.app {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.container {
+  background: #fff;
+  border-radius: 10px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 360px;
+}
+
+input, select {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+button {
+  background: #ffb300;
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 1rem;
+  width: 100%;
+}
+
+button:hover {
+  background: #ffc107;
+}
+
+#results {
+  margin-top: 1rem;
+  text-align: left;
+}
+
+.shopping {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  width: 240px;
+}
+
+.shopping h2 {
+  margin-top: 0;
+}
+
+#shopping-list {
+  list-style: none;
+  padding-left: 0;
+  max-height: 60vh;
+  overflow: auto;
+}
+
+#shopping-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.25rem 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+#shopping-list li button {
+  background: transparent;
+  color: #ff5252;
+  border: none;
+  cursor: pointer;
+  padding: 0.2rem 0.4rem;
+}
+
+#clear-shopping {
+  margin-top: 0.75rem;
+  background: #ff5252;
+}
